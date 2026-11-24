@@ -1,0 +1,1899 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dubai Holidays from the UK | City One UK</title>
+    <meta name="description"
+        content="Tailor-made holidays from the United Kingdom to Dubai and beyond. Request a tailored quote from City One UK.">
+    <link rel="canonical" href="https://cityoneuk.com/">
+    <meta name="theme-color" content="#faf7f2">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta property="og:title" content="Dubai Holidays from the UK | City One UK">
+    <meta property="og:description"
+        content="Tailor-made holidays from the United Kingdom to Dubai and beyond. Request a tailored quote from City One UK.">
+    <meta property="og:url" content="https://cityoneuk.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:image"
+        content="/assets/img/hero/Dubai Marina Night Dhow Cruise.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+
+    <style>
+        /* section heading helper */
+        .sh {
+            text-align: center;
+            max-width: 46rem;
+            margin: 0 auto 3.5rem
+        }
+
+        .sh .eyebrow {
+            justify-content: center
+        }
+
+        .sh p {
+            margin-top: 1rem;
+            color: var(--grey)
+        }
+
+        .sh.lt p {
+            color: var(--grey)
+        }
+
+        /* ---------- stats counter (BRIGHTER overlay) ---------- */
+        .stats {
+            position: relative;
+            color: #fff;
+            background: var(--black) url("https://images.unsplash.com/photo-1763535274035-48581728effd?auto=format&fit=crop&w=1600&q=70") center/cover fixed;
+            padding: clamp(4rem, 8vw, 6.5rem) 0
+        }
+
+        .stats:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(110deg, rgba(67, 36, 36, .55), rgba(0, 0, 0, .42))
+        }
+
+        .stats .wrap {
+            position: relative
+        }
+
+        .sg {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem
+        }
+
+        .st {
+            text-align: center;
+            padding: 2rem 1rem;
+            border: 1px solid rgba(255, 255, 255, .3);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, .12);
+            backdrop-filter: blur(8px);
+            transition: .3s;
+            text-shadow: 0 1px 6px rgba(0, 0, 0, .35)
+        }
+
+        .st:hover {
+            transform: translateY(-6px);
+            border-color: var(--red)
+        }
+
+        .st b {
+            display: block;
+            font: 700 clamp(2.4rem, 5vw, 3.8rem)/1 var(--serif);
+            color: #fff
+        }
+
+        .st b em {
+            color: #fff;
+            font-style: normal;
+            opacity: .85
+        }
+
+        .st span.l {
+            display: block;
+            margin-top: .8rem;
+            font: 700 .72rem var(--sans);
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: #fff
+        }
+
+        @media(max-width:900px) {
+            .sg {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .stats {
+                background-attachment: scroll
+            }
+        }
+
+        /* ---------- bento destinations ---------- */
+        .bn {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 220px;
+            gap: 1rem
+        }
+
+        .bt {
+            position: relative;
+            border-radius: 18px;
+            overflow: hidden;
+            color: #fff;
+            text-decoration: none;
+            display: block
+        }
+
+        .bt .ph {
+            position: absolute;
+            inset: 0
+        }
+
+        .bt .ph:after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent 45%, rgba(0, 0, 0, .65))
+        }
+
+        .bt .t {
+            position: absolute;
+            inset: auto 0 0;
+            padding: 1.1rem 1.2rem;
+            z-index: 2
+        }
+
+        .bt small {
+            display: block;
+            font: 700 .64rem var(--sans);
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: #ffd0d5;
+            margin-bottom: .25rem
+        }
+
+        .bt h3 {
+            font-size: 1.1rem
+        }
+
+        .bt p {
+            font-size: .85rem;
+            color: #f0f0f0;
+            margin-top: .3rem;
+            max-width: 30rem
+        }
+
+        .bt .ar {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            z-index: 2;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .18);
+            border: 1px solid rgba(255, 255, 255, .4);
+            backdrop-filter: blur(8px);
+            display: grid;
+            place-items: center;
+            transition: .3s
+        }
+
+        .bt:hover .ar {
+            background: var(--red);
+            border-color: var(--red);
+            transform: rotate(-45deg)
+        }
+
+        .bt.big {
+            grid-column: span 2;
+            grid-row: span 2
+        }
+
+        .bt.big h3 {
+            font-size: 1.5rem
+        }
+
+        .bt.wide {
+            grid-column: 1/-1
+        }
+
+        @media(max-width:900px) {
+            .bn {
+                grid-template-columns: 1fr 1fr;
+                grid-auto-rows: 200px
+            }
+
+            .bt.big {
+                grid-row: span 1
+            }
+        }
+
+        @media(max-width:520px) {
+            .bn {
+                grid-template-columns: 1fr
+            }
+
+            .bt.big,
+            .bt.wide {
+                grid-column: auto
+            }
+        }
+
+        /* ---------- why us (BRIGHTER: light section) ---------- */
+        .why2 {
+            background: var(--cream);
+            color: var(--black);
+            position: relative;
+            overflow: hidden
+        }
+
+        .why2:before {
+            content: "";
+            position: absolute;
+            width: 520px;
+            height: 520px;
+            right: -160px;
+            top: -160px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(237, 28, 46, .14), transparent 70%)
+        }
+
+        .why2 .wrap {
+            position: relative
+        }
+
+        .wg {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem
+        }
+
+        .wc {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, .07);
+            border-radius: 20px;
+            padding: 2rem 1.6rem;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .06);
+            transition: .3s
+        }
+
+        .wc:hover {
+            background: #fff;
+            transform: translateY(-6px);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, .12)
+        }
+
+        .wc .ic {
+            width: 58px;
+            height: 58px;
+            border-radius: 16px;
+            background: var(--red);
+            display: grid;
+            place-items: center;
+            margin-bottom: 1.4rem
+        }
+
+        .wc svg {
+            width: 28px;
+            height: 28px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        .wc h3 {
+            font-size: 1.25rem;
+            margin-bottom: .6rem
+        }
+
+        .wc p {
+            color: var(--grey);
+            font-size: .92rem
+        }
+
+        @media(max-width:1000px) {
+            .wg {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        @media(max-width:600px) {
+            .wg {
+                grid-template-columns: 1fr
+            }
+        }
+
+        /* ---------- compact intro ---------- */
+        .intro.cmp .wrap {
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem
+        }
+
+        .intro.cmp h2 {
+            font-size: clamp(1.8rem, 3.4vw, 2.6rem)
+        }
+
+        .intro.cmp p {
+            margin: 1rem 0 1.2rem;
+            font-size: .95rem
+        }
+
+        .intro.cmp .stack {
+            padding-bottom: 3rem
+        }
+
+        .intro.cmp .stack .a {
+            aspect-ratio: 16/11;
+            margin-left: 12%;
+            border-radius: 16px
+        }
+
+        .intro.cmp .stack .b {
+            width: 34%;
+            border-width: 6px;
+            border-radius: 14px
+        }
+
+        @media(max-width:800px) {
+            .intro.cmp .wrap {
+                grid-template-columns: 1fr;
+                gap: 2rem
+            }
+        }
+
+        /* ---------- section heading row ---------- */
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem
+        }
+
+        .top h2 {
+            font-size: clamp(1.8rem, 4vw, 3rem)
+        }
+
+        /* ---------- scenes (BRIGHTER overlay) ---------- */
+        .scn {
+            position: relative;
+            color: #fff;
+            background: #101010 url("https://images.unsplash.com/photo-1473116763249-2faaef81ccda?q=80&w=1196&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D") center/cover fixed;
+            padding: clamp(3.5rem, 7vw, 6rem) 0
+        }
+
+        .scn:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, .28), rgba(0, 0, 0, .1) 50%, rgba(0, 0, 0, .35))
+        }
+
+        .scn .wrap {
+            position: relative
+        }
+
+        .scn .top {
+            margin-bottom: 2rem;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, .4)
+        }
+
+        .acc {
+            display: flex;
+            gap: .7rem;
+            height: clamp(340px, 44vw, 420px)
+        }
+
+        .ac {
+            position: relative;
+            flex: 1;
+            min-width: 0;
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, .3);
+            transition: flex .6s cubic-bezier(.2, .7, .2, 1), height .5s
+        }
+
+        .ac.on {
+            flex: 5
+        }
+
+        .ac .ph {
+            position: absolute;
+            inset: 0
+        }
+
+        .ac .ph:after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent 45%, rgba(0, 0, 0, .6))
+        }
+
+        .ac .n {
+            position: absolute;
+            top: 1rem;
+            left: 0;
+            right: 0;
+            text-align: center;
+            z-index: 2;
+            font: 700 .72rem var(--sans);
+            letter-spacing: .15em
+        }
+
+        .ac .vtw {
+            position: absolute;
+            inset: auto 0 1.2rem;
+            display: flex;
+            justify-content: center;
+            z-index: 2;
+            transition: opacity .2s
+        }
+
+        .ac .vt {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            font: 700 .78rem var(--sans);
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            white-space: nowrap
+        }
+
+        .ac.on .vtw {
+            opacity: 0
+        }
+
+        .ac .full {
+            position: absolute;
+            inset: auto 0 0;
+            padding: 1.4rem;
+            z-index: 2;
+            opacity: 0;
+            transform: translateY(12px);
+            pointer-events: none;
+            transition: .4s
+        }
+
+        .ac.on .full {
+            opacity: 1;
+            transform: none;
+            transition-delay: .25s;
+            pointer-events: auto
+        }
+
+        .ac .full h3 {
+            font-size: 1.4rem
+        }
+
+        .ac .full p {
+            font-size: .88rem;
+            color: #f0f0f0;
+            margin: .4rem 0 .8rem;
+            max-width: 24rem
+        }
+
+        @media(max-width:900px) {
+            .scn {
+                background-attachment: scroll
+            }
+        }
+
+        @media(max-width:700px) {
+            .acc {
+                flex-direction: column;
+                height: auto
+            }
+
+            .ac {
+                flex: none;
+                height: 68px
+            }
+
+            .ac.on {
+                flex: none;
+                height: 250px
+            }
+
+            .ac .n {
+                display: none
+            }
+
+            .ac .vtw {
+                inset: 0;
+                align-items: center;
+                justify-content: flex-start;
+                padding-left: 1.2rem
+            }
+
+            .ac .vt {
+                writing-mode: horizontal-tb;
+                transform: none
+            }
+        }
+
+        /* ---------- featured holidays: horizontal cards ---------- */
+        .pk3 {
+            background: var(--cream)
+        }
+
+        .pl {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.4rem
+        }
+
+        .pr {
+            display: grid;
+            grid-template-columns: 40% 1fr;
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            text-decoration: none;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .07);
+            transition: .3s
+        }
+
+        .pr:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, .13)
+        }
+
+        .pr .ph {
+            min-height: 190px
+        }
+
+        .pr .b {
+            padding: 1.3rem 1.4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: .5rem
+        }
+
+        .pr .chip {
+            align-self: flex-start;
+            font: 700 .66rem var(--sans);
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            color: var(--red);
+            border: 1px solid var(--red);
+            border-radius: 999px;
+            padding: .25rem .7rem
+        }
+
+        .pr h3 {
+            font-size: 1.15rem;
+            line-height: 1.25
+        }
+
+        .pr p {
+            font-size: .85rem;
+            color: var(--grey)
+        }
+
+        .pr .q {
+            display: flex;
+            gap: .5rem;
+            align-items: center;
+            margin-top: .3rem;
+            font: 700 .72rem var(--sans);
+            letter-spacing: .14em;
+            text-transform: uppercase
+        }
+
+        .pr .q i {
+            font-style: normal;
+            color: var(--red);
+            transition: .3s
+        }
+
+        .pr:hover .q i {
+            transform: translateX(5px)
+        }
+
+        @media(max-width:900px) {
+            .pl {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:520px) {
+            .pr {
+                grid-template-columns: 1fr
+            }
+
+            .pr .ph {
+                aspect-ratio: 16/9;
+                min-height: 0
+            }
+        }
+
+        /* ---------- NEW: heritage & culture ---------- */
+        .her {
+            background: #fff
+        }
+
+        .her .ph {
+            background: #eadfce
+        }
+
+        .hg {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.2rem;
+            margin-top: 2.5rem
+        }
+
+        .hc {
+            position: relative;
+            display: block;
+            min-height: 260px;
+            border-radius: 18px;
+            overflow: hidden;
+            color: #fff;
+            text-decoration: none;
+            background: #eadfce
+        }
+
+        .hc .ph {
+            position: absolute;
+            inset: 0
+        }
+
+        .hc .ph:after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent 35%, rgba(0, 0, 0, .7))
+        }
+
+        .hc .b {
+            position: absolute;
+            inset: auto 0 0;
+            padding: 1.2rem 1.3rem;
+            z-index: 2
+        }
+
+        .hc small {
+            display: block;
+            font: 700 .64rem var(--sans);
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: #ffe3a8;
+            margin-bottom: .3rem
+        }
+
+        .hc h3 {
+            font-size: 1.15rem
+        }
+
+        .hc p {
+            font-size: .84rem;
+            color: #f0f0f0;
+            margin-top: .3rem
+        }
+
+        .hc:hover .ph {
+            transform: scale(1.04)
+        }
+
+        .hc .ph {
+            transition: transform .6s
+        }
+
+        @media(max-width:900px) {
+            .hg {
+                grid-template-columns: 1fr 1fr
+            }
+        }
+
+        @media(max-width:520px) {
+            .hg {
+                grid-template-columns: 1fr
+            }
+        }
+
+        /* ---------- NEW: group packages ---------- */
+        .grp {
+            background: var(--cream)
+        }
+
+        .grp .gw {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 3rem;
+            align-items: center
+        }
+
+        .grp .gw>div:first-child p {
+            margin: 1rem 0 1.4rem;
+            color: var(--grey)
+        }
+
+        .grp ul.gl {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 1.6rem;
+            display: grid;
+            gap: .6rem
+        }
+
+        .grp ul.gl li {
+            display: flex;
+            gap: .6rem;
+            align-items: flex-start;
+            font-size: .95rem
+        }
+
+        .grp ul.gl li:before {
+            content: "\2713";
+            color: var(--red);
+            font-weight: 700
+        }
+
+        .gt {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem
+        }
+
+        .gc {
+            background: #fff;
+            border-radius: 18px;
+            padding: 1.5rem 1.3rem;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .06);
+            border: 1px solid rgba(0, 0, 0, .05);
+            transition: .3s
+        }
+
+        .gc:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, .12)
+        }
+
+        .gc .ic {
+            width: 46px;
+            height: 46px;
+            border-radius: 14px;
+            background: var(--red);
+            display: grid;
+            place-items: center;
+            margin-bottom: 1rem
+        }
+
+        .gc svg {
+            width: 24px;
+            height: 24px;
+            stroke: #fff;
+            fill: none;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round
+        }
+
+        .gc h3 {
+            font-size: 1.05rem;
+            margin-bottom: .35rem
+        }
+
+        .gc p {
+            font-size: .85rem;
+            color: var(--grey)
+        }
+
+        .grp .cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap
+        }
+
+        @media(max-width:900px) {
+            .grp .gw {
+                grid-template-columns: 1fr;
+                gap: 2rem
+            }
+        }
+
+        @media(max-width:520px) {
+            .gt {
+                grid-template-columns: 1fr
+            }
+        }
+
+        /* ---------- ideas & guides ---------- */
+        .jr3 {
+            background: #fff
+        }
+
+        .jl {
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            gap: 1.4rem
+        }
+
+        .jf {
+            position: relative;
+            min-height: 430px;
+            border-radius: 18px;
+            overflow: hidden;
+            color: #fff;
+            text-decoration: none;
+            display: block
+        }
+
+        .jf .ph {
+            position: absolute;
+            inset: 0
+        }
+
+        .jf .ph:after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(transparent 40%, rgba(0, 0, 0, .7))
+        }
+
+        .jf .b {
+            position: absolute;
+            inset: auto 0 0;
+            padding: 1.6rem;
+            z-index: 2
+        }
+
+        .jf h3 {
+            font-size: 1.5rem;
+            margin: .7rem 0 .4rem
+        }
+
+        .jf p {
+            font-size: .9rem;
+            color: #f0f0f0;
+            max-width: 30rem
+        }
+
+        .jf .cat {
+            display: inline-block;
+            background: var(--red);
+            color: #fff;
+            padding: .3rem .75rem;
+            border-radius: 999px
+        }
+
+        .jside {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 1.4rem
+        }
+
+        .js {
+            display: grid;
+            grid-template-columns: 42% 1fr;
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            text-decoration: none;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .07);
+            transition: .3s
+        }
+
+        .js:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 44px rgba(0, 0, 0, .13)
+        }
+
+        .js .ph {
+            min-height: 170px
+        }
+
+        .js .b {
+            padding: 1.3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: .45rem
+        }
+
+        .js h3 {
+            font-size: 1.05rem;
+            line-height: 1.3
+        }
+
+        .js p {
+            font-size: .85rem;
+            color: var(--grey)
+        }
+
+        .jr3 .cat {
+            font: 700 .66rem var(--sans);
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            color: var(--red)
+        }
+
+        .jr3 .jf .cat {
+            color: #fff
+        }
+
+        .jr3 .more {
+            font: 700 .7rem var(--sans);
+            letter-spacing: .15em;
+            text-transform: uppercase;
+            color: var(--red)
+        }
+
+        @media(max-width:900px) {
+            .jl {
+                grid-template-columns: 1fr
+            }
+
+            .jf {
+                min-height: 340px
+            }
+        }
+
+        @media(max-width:520px) {
+            .js {
+                grid-template-columns: 1fr
+            }
+
+            .js .ph {
+                aspect-ratio: 16/9;
+                min-height: 0
+            }
+        }
+
+        /* ---------- final CTA (BRIGHTER overlay) ---------- */
+        .fin2 {
+            position: relative;
+            color: #fff;
+            text-align: center;
+            background: var(--black) url("assets/img/hero/Dubai Marina Night Dhow Cruise.png") center/cover;
+            padding: clamp(5rem, 10vw, 9rem) 0
+        }
+
+        .fin2:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16, 16, 16, .48), rgba(90, 26, 32, .5))
+        }
+
+        .fin2 .wrap {
+            position: relative;
+            max-width: 900px;
+            text-shadow: 0 1px 10px rgba(0, 0, 0, .35)
+        }
+
+        .fin2 .eyebrow {
+            justify-content: center;
+            color: #fff
+        }
+
+        .fin2 .eyebrow:before {
+            background: #fff
+        }
+
+        .fin2 h2 {
+            font-size: clamp(2.2rem, 6vw, 4.6rem)
+        }
+
+        .fin2 p {
+            margin: 1.4rem auto 2rem;
+            max-width: 34rem;
+            color: #fff
+        }
+
+        .fin2 .cta {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap
+        }
+
+        .fin2 address {
+            font-style: normal;
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, .35);
+            color: #fff;
+            font-size: .9rem
+        }
+    </style>
+
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"City One UK","url":"https://cityoneuk.com","logo":"https://cityoneuk.com/assets/img/logo.png"}</script>
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"City One UK","url":"https://cityoneuk.com"}</script>
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"City One UK","url":"https://cityoneuk.com"}</script>
+</head>
+
+<body>
+    <header class="hdr">
+        <div class="wrap"><a class="logo" href="/"><img src="/assets/img/logo.png" width="130" height="49"
+                    alt="City One Tourism &amp; Travel"></a>
+            <ul class="nav">
+                <li><a href="/" class="on">Home</a></li>
+                <li><a href="/destinations/">Destinations</a>
+                    <ul class="dd">
+                        <li><a href="/destinations/dubai/">Dubai</a></li>
+                        <li><a href="/destinations/abu-dhabi/">Abu Dhabi</a></li>
+                         
+                        <li><a href="/destinations/oman/">Oman</a></li>
+                        <li><a href="/destinations/qatar/">Qatar</a></li>
+                        <li><a href="/destinations/saudi-arabia/">Saudi Arabia</a></li>
+                        <li><a href="/destinations/bahrain/">Bahrain</a></li>
+                        <li><a href="/destinations/maldives/">Maldives</a></li>
+                    </ul>
+                </li>
+                <li><a href="/destinations/dubai/">Dubai Holidays</a></li>
+                <li><a href="/packages/">Packages</a>
+                    <ul class="dd">
+                        <li><a href="/packages/dubai-city-break/">Dubai City Break</a></li>
+                        <li><a href="/packages/dubai-abu-dhabi/">Dubai &amp; Abu Dhabi Holiday</a></li>
+                        <li><a href="/packages/dubai-adventure/">Dubai Adventure Holiday</a></li>
+                        <li><a href="/packages/dubai-luxury-escape/">Dubai Luxury Escape</a></li>
+                        <li><a href="/packages/dubai-family-holiday/">Dubai Family Holiday</a></li>
+                        <li><a href="/packages/dubai-honeymoon/">Dubai Honeymoon</a></li>
+                        <li><a href="/packages/dubai-desert-safari/">Dubai Desert Safari</a></li>
+                        <li><a href="/packages/dubai-shopping-holiday/">Dubai Shopping Holiday</a></li>
+                        <li><a href="/packages/dubai-heritage-culture/">Heritage &amp; Culture</a></li>
+                        <li><a href="/packages/group-holidays/">Group Packages</a></li>
+                    </ul>
+                </li>
+                <li><a href="/experiences/">Experiences</a></li>
+                <li><a href="/about/">About Us</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul><a href="/contact/" class="btn" data-enquire="">Enquire Now</a><button class="burger"
+                aria-label="Open menu">MENU</button>
+        </div>
+    </header>
+    <nav class="mnav" aria-label="Mobile"><button>CLOSE &times;</button><a href="/">Home</a><a
+            href="/destinations/">Destinations</a><a href="/destinations/dubai/">Dubai Holidays</a><a
+            href="/packages/">Packages</a><a href="/packages/dubai-heritage-culture/">Heritage &amp; Culture</a><a
+            href="/packages/group-holidays/">Group Packages</a><a href="/experiences/">Experiences</a><a
+            href="/about/">About Us</a><a href="/contact/">Contact</a><a href="/contact/" data-enquire="">Enquire
+            Now</a></nav>
+
+    <main id="main">
+        <!-- ================= HERO ================= -->
+        <section class="hero2">
+            <div class="slides">
+                <div class="slide on"><img src="/assets/img/hero/desert.png"
+                        alt="Two City One safari vehicles driving across Dubai desert dunes at sunset"
+                        fetchpriority="high" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+                </div>
+                <div class="slide"><img src="/assets/img/hero/Dubai skyline under a bright blue sky.png"
+                        alt="Burj Khalifa and the Dubai skyline" loading="lazy" decoding="async"
+                        referrerpolicy="no-referrer" onerror="this.remove()"></div>
+                <div class="slide"><img src="/assets/img/hero/Dubai honeymoon at golden sunset.png"
+                        alt="Burj Al Arab, Dubai" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                        onerror="this.remove()"></div>
+                <div class="slide"><img src="/assets/img/hero/Dubai Marina Night Dhow Cruise.png"
+                        alt="Dubai skyline at sunset" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                        onerror="this.remove()"></div>
+            </div>
+            <div class="wrap">
+                <div><span class="badge"><i></i>Tailor-made holidays from the UK</span>
+                    <h1>Your journey begins <span>beyond the ordinary.</span></h1>
+                    <p>Discover extraordinary holidays from the United Kingdom to Dubai and beyond. Tell us your dates
+                        and airport and we will prepare a tailored quote.</p>
+                    <div class="cta"><a class="btn pill" href="/destinations/dubai/">Explore Dubai</a><a
+                            class="btn pill glass" href="/contact/" data-enquire=""><span
+                                aria-hidden="true">&#9654;</span> Plan your journey</a></div>
+                </div>
+                <div class="fcs"><a class="fc" href="/packages/dubai-luxury-escape/">
+                        <figure class="ph th"><img
+                                src="https://images.unsplash.com/photo-1546412414-e1885259563a?auto=format&fit=crop&w=1600&q=70"
+                                alt="Dubai Luxury Escape" loading="lazy" decoding="async" class=""
+                                referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                        <div><b>Dubai Luxury Escape</b><span>Dubai, UAE</span><em>Request a tailored quote</em></div><i
+                            aria-hidden="true">&rarr;</i>
+                    </a><a class="fc" href="/packages/maldives-escape/">
+                        <figure class="ph th"><img
+                                src="https://unsplash.com/photos/GSZQ_eupukE/download?force=true&w=1600"
+                                alt="Maldives Escape" loading="lazy" decoding="async" class=""
+                                referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                        <div><b>Maldives Escape</b><span>Maldives</span><em>Request a tailored quote</em></div><i
+                            aria-hidden="true">&rarr;</i>
+                    </a></div>
+            </div>
+            <div class="dots"><button aria-label="Show slide 1" class="on"></button><button
+                    aria-label="Show slide 2"></button><button aria-label="Show slide 3"></button><button
+                    aria-label="Show slide 4"></button></div>
+        </section>
+
+        <!-- ================= INTRO ================= -->
+        <section class="intro cmp sec">
+            <div class="wrap">
+                <div>
+                    <div class="eyebrow">Destination</div>
+                    <h2 class="rv">Discover Dubai, your way.</h2>
+                    <p>Whether you want a short city break or a longer holiday that mixes city, desert and a day in Abu
+                        Dhabi, we plan tailor-made Dubai holidays for UK travellers.</p>
+                    <ul class="chips" style="margin-bottom:1.5rem">
+                        <li>City</li>
+                        <li>Heritage</li>
+                        <li>Culture</li>
+                        <li>Desert</li>
+                        <li>Beaches</li>
+                        <li>Abu Dhabi</li>
+                        <li>Groups</li>
+                    </ul>
+                    <a class="btn dk" href="/destinations/dubai/">Explore Dubai</a>
+                </div>
+                <div class="stack rv"><span class="tag">Dubai, UAE</span>
+                    <figure class="ph a"><img src="/assets/img/hero/Dubai Desert Safari with Falconer.png"
+                            alt="Desert safari in Dubai with a falconer" loading="lazy" decoding="async" class=""
+                            referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                    <figure class="ph b"><img
+                            src="https://images.unsplash.com/photo-1546412414-e1885259563a?auto=format&fit=crop&w=1600&q=70"
+                            alt="Burj Al Arab, Dubai" loading="lazy" decoding="async" class=""
+                            referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ANIMATED NUMBERS ================= -->
+        <section class="stats" aria-label="City One UK in numbers">
+            <div class="wrap">
+                <div class="sg">
+                    <div class="st rv"><b><span data-count="10000">10,000</span><em>+</em></b><span class="l">Happy
+                            clients</span></div>
+                    <div class="st rv"><b><span data-count="15">15</span><em>+</em></b><span class="l">Years of
+                            experience</span></div>
+                    <div class="st rv"><b><span data-count="25">25</span><em>+</em></b><span class="l">Destinations
+                            covered</span></div>
+                    <div class="st rv"><b><span data-count="5000">5,000</span><em>+</em></b><span class="l">Holidays
+                            planned</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DUBAI, IN SEVEN SCENES ================= -->
+        <section class="scn sec">
+            <div class="wrap">
+                <div class="top">
+                    <div>
+                        <div class="eyebrow">Experiences</div>
+                        <h2>Dubai, in seven scenes.</h2>
+                    </div><a class="link" href="/experiences/">All experiences</a>
+                </div>
+                <div class="acc">
+                    <div class="ac on" tabindex="0" role="button" aria-label="Burj Khalifa">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1634007626524-f47fa37810a7?auto=format&fit=crop&w=1600&q=70"
+                                alt="Burj Khalifa" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">01</span><span class="vtw"><span
+                                class="vt">Burj Khalifa</span></span>
+                        <div class="full">
+                            <h3>Burj Khalifa</h3>
+                            <p>Take in the city from the world's tallest tower.</p><a class="link"
+                                href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ac" tabindex="0" role="button" aria-label="Dubai Marina">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1766526578439-f4bc54c079f5?auto=format&fit=crop&w=1600&q=70"
+                                alt="Dubai Marina" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">02</span><span class="vtw"><span
+                                class="vt">Dubai Marina</span></span>
+                        <div class="full">
+                            <h3>Dubai Marina</h3>
+                            <p>Waterfront dining, towers and evening walks.</p><a class="link"
+                                href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ac" tabindex="0" role="button" aria-label="Desert Safari">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1763535274035-48581728effd?auto=format&fit=crop&w=1600&q=70"
+                                alt="Desert Safari" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">03</span><span class="vtw"><span
+                                class="vt">Desert Safari</span></span>
+                        <div class="full">
+                            <h3>Desert Safari</h3>
+                            <p>Dunes at sunset and an evening in the desert.</p><a class="link"
+                                href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ac" tabindex="0" role="button" aria-label="Luxury Stays">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1600&q=70"
+                                alt="Luxury Stays" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">04</span><span class="vtw"><span
+                                class="vt">Luxury Stays</span></span>
+                        <div class="full">
+                            <h3>Luxury Stays</h3>
+                            <p>Hotels chosen for service, setting and style.</p><a class="link"
+                                href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ac" tabindex="0" role="button" aria-label="Dubai Coast">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1784285571900-fdd73d3c161a?auto=format&fit=crop&w=1600&q=70"
+                                alt="Dubai Coast" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">05</span><span class="vtw"><span
+                                class="vt">Dubai Coast</span></span>
+                        <div class="full">
+                            <h3>Dubai Coast</h3>
+                            <p>Gulf-coast sand, sea and sun.</p><a class="link" href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ac" tabindex="0" role="button" aria-label="Abu Dhabi Day Trip">
+                        <figure class="ph"><img src=" https://images.unsplash.com/photo-1628859017536-c2f1d69f3c84?q=80&w=937&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Abu Dhabi Day Trip" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">06</span><span class="vtw"><span
+                                class="vt">Abu Dhabi Day Trip</span></span>
+                        <div class="full">
+                            <h3>Abu Dhabi Day Trip</h3>
+                            <p>Sheikh Zayed Grand Mosque and beyond.</p><a class="link" href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                    <div class="ac" tabindex="0" role="button" aria-label="Skyline at Dusk">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1782078292081-8fb6de1c54df?auto=format&fit=crop&w=1600&q=70"
+                                alt="Skyline at Dusk" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="n">07</span><span class="vtw"><span
+                                class="vt">Skyline at Dusk</span></span>
+                        <div class="full">
+                            <h3>Skyline at Dusk</h3>
+                            <p>Golden-hour views over the city.</p><a class="link" href="/experiences/">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURED HOLIDAYS ================= -->
+        <section class="pk3 sec">
+            <div class="wrap">
+                <div class="top">
+                    <div>
+                        <div class="eyebrow">Dubai holiday packages</div>
+                        <h2 class="rv">Featured holidays.</h2>
+                    </div><a class="btn dk" href="/packages/">All packages</a>
+                </div>
+                <div class="pl">
+                    <a class="pr rv" href="/packages/dubai-abu-dhabi/">
+                        <figure class="ph"><img src="https://images.unsplash.com/photo-1667592441284-b590021411e3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Dubai &amp; Abu Dhabi Holiday" loading="lazy" decoding="async"
+                                referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">6 Nights / 7 Days</span>
+                            <h3>Dubai &amp; Abu Dhabi Holiday</h3><span class="q">Request a tailored quote <i
+                                    aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                    <a class="pr rv" href="/packages/dubai-city-break/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1628859017536-c2f1d69f3c84?q=80&w=937&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Dubai City Break" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">4 Nights / 5 Days</span>
+                            <h3>Dubai City Break</h3><span class="q">Request a tailored quote <i
+                                    aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                    <a class="pr rv" href="/packages/dubai-adventure/">
+                        <figure class="ph"><img src="assets/img/hero/desert-safari.webp" alt="Dubai Adventure Holiday"
+                                loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+                        </figure>
+                        <div class="b"><span class="chip">7 Nights / 8 Days</span>
+                            <h3>Dubai Adventure Holiday</h3><span class="q">Request a tailored quote <i
+                                    aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                    <a class="pr rv" href="/packages/dubai-luxury-escape/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1546412414-e1885259563a?auto=format&fit=crop&w=1600&q=70"
+                                alt="Dubai Luxury Escape" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">Luxury</span>
+                            <h3>Dubai Luxury Escape</h3><span class="q">Request a tailored quote <i
+                                    aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                    <a class="pr rv" href="/packages/dubai-honeymoon/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1623137285582-8a3608b5ff09?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Dubai Honeymoon" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">Honeymoon</span>
+                            <h3>Dubai Honeymoon</h3><span class="q">Request a tailored quote <i
+                                    aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                    <a class="pr rv" href="/packages/dubai-desert-safari/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1742237281799-85c274bbbec1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Dubai Desert Safari" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">Desert Safari</span>
+                            <h3>Dubai Desert Safari</h3><span class="q">Request a tailored quote <i
+                                    aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= NEW: HERITAGE & CULTURE ================= -->
+        <section class="her sec" id="heritage">
+            <div class="wrap">
+                <div class="top">
+                    <div>
+                        <div class="eyebrow">Heritage &amp; culture</div>
+                        <h2 class="rv">Traditions, old and new.</h2>
+                        <p style="margin-top:1rem;max-width:36rem;color:var(--grey)">Forts, souks, mosques and living
+                            traditions. Holidays for travellers who like to understand the places they visit.</p>
+                    </div>
+                    <!-- <a class="btn dk" href="/packages/dubai-adventure/">View heritage holidays</a> -->
+                </div>
+                <div class="pl">
+                    <a class="pr rv" href="/packages/dubai-adventure/">
+                        <figure class="ph"><img
+                                src="assets/img/photos/Sharjah Heritage in Golden Light.png"
+                                alt="Al Fahidi Historical District wind-tower houses, Dubai" loading="lazy"
+                                decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">Dubai</span>
+                            <h3>Dubai Heritage &amp; Culture</h3>
+                            <p>Al Fahidi, the Creek by abra, the Gold and Spice Souks and the Etihad Museum.</p><span
+                                class="q">Request a tailored quote <i aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                    <a class="pr rv" href="/packages/abu-dhabi-holiday/">
+                        <figure class="ph"><img src="https://images.unsplash.com/photo-1783685160572-37a017e266a4?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Sheikh Zayed Grand Mosque, Abu Dhabi" loading="lazy" decoding="async"
+                                referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                        <div class="b"><span class="chip">Abu Dhabi</span>
+                            <h3>Abu Dhabi Art &amp; Culture</h3>
+                            <p>Sheikh Zayed Grand Mosque, Louvre Abu Dhabi and Qasr Al Watan.</p><span class="q">Request
+                                a tailored quote <i aria-hidden="true">&rarr;</i></span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hg">
+                    <!-- <a class="hc rv" href="/packages/sharjah-heritage/">
+                        <figure class="ph"><img src="assets/img/photos/Sharjah Heritage in Golden Light.png"
+                                alt="Heart of Sharjah old town" loading="lazy" decoding="async"
+                                referrerpolicy="no-referrer" onerror="this.remove()">
+                        </figure>
+                        <div class="b"><small>Sharjah</small>
+                            <h3>Arts &amp; Heritage</h3>
+                            <p>Museums, calligraphy and the old town.</p>
+                        </div>
+                    </a>
+                    <a class="hc rv" href="/packages/al-ain-heritage/">
+                        <figure class="ph"><img
+                                src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/07/82/4f/8c.jpg"
+                                alt="Al Ain Oasis and fort" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()">
+                        </figure>
+                        <div class="b"><small>UNESCO sites</small>
+                            <h3>Al Ain &amp; Hili</h3>
+                            <p>Oasis walks, forts and ancient tombs.</p>
+                        </div>
+                    </a>
+                    <a class="hc rv" href="/packages/oman-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1701087489220-ad97290ef295?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Nizwa Fort, Oman" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()">
+                        </figure>
+                        <div class="b"><small>Oman</small>
+                            <h3>Forts &amp; Souks</h3>
+                            <p>Nizwa Fort, Muttrah Souq and Bahla.</p>
+                        </div>
+                    </a> -->
+                    <a class="hc rv" href="/packages/georgia-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1683222279623-30d86d4ff887?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Georgia old town" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure>
+                        <div class="b"><small>Georgia</small>
+                            <h3>Old Towns &amp; Monasteries</h3>
+                            <p>Tbilisi, wine country and mountain churches.</p>
+                        </div>
+                    </a>
+                    <a class="hc rv" href="/packages/turkey-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1605581810011-c6d684e7ca22?q=80&w=1138&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Historic mosques of Istanbul" loading="lazy" decoding="async"
+                                referrerpolicy="no-referrer" onerror="this.remove()">
+                        </figure>
+                        <div class="b"><small>Turkey</small>
+                            <h3>Empires &amp; Bazaars</h3>
+                            <p>Istanbul, Cappadocia and ancient sites.</p>
+                        </div>
+                    </a>
+                    <a class="hc rv" href="/packages/egypt-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1760650454610-0a4c9a5d0bb6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Temples along the Nile, Egypt" loading="lazy" decoding="async"
+                                referrerpolicy="no-referrer" onerror="this.remove()">
+                        </figure>
+                        <div class="b"><small>Egypt</small>
+                            <h3>Pharaohs &amp; the Nile</h3>
+                            <p>Cairo, Luxor and Aswan.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= NEW: GROUP PACKAGES ================= -->
+        <section class="grp sec" id="groups">
+            <div class="wrap gw">
+                <div>
+                    <div class="eyebrow">Group packages</div>
+                    <h2 class="rv">Travelling together, planned properly.</h2>
+                    <p>From friends and family reunions to clubs, schools and corporate teams, we plan group holidays
+                        with one point of contact and one tailored quote.</p>
+                    <ul class="gl">
+                        <li>Group sizes from 10 travellers upwards</li>
+                        <li>Shared itineraries with free time built in</li>
+                        <li>Group leader place can be requested in your enquiry</li>
+                        <li>Private transfers, guides and group dining arranged for you</li>
+                    </ul>
+                    <div class="cta"><a class="btn" href="/contact/" data-enquire="">Request a group quote</a>
+                        <!-- <a class="btn dk" href="/packages/group-holidays/">Group holidays</a> -->
+                    </div>
+                </div>
+                <div class="gt">
+                    <div class="gc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="9" cy="8" r="3" />
+                                <circle cx="17" cy="9" r="2.5" />
+                                <path d="M3 20a6 6 0 0 1 12 0M15 15a5 5 0 0 1 6 5" />
+                            </svg></div>
+                        <h3>Friends &amp; family</h3>
+                        <p>Reunions, milestone birthdays and big celebrations.</p>
+                    </div>
+                    <div class="gc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="3" y="7" width="18" height="13" rx="2" />
+                                <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18" />
+                            </svg></div>
+                        <h3>Corporate &amp; incentive</h3>
+                        <p>Team trips, conferences and reward travel.</p>
+                    </div>
+                    <div class="gc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M2 9l10-5 10 5-10 5z" />
+                                <path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5" />
+                            </svg></div>
+                        <h3>Schools &amp; universities</h3>
+                        <p>Educational and cultural study tours.</p>
+                    </div>
+                    <div class="gc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+                            </svg></div>
+                        <h3>Clubs &amp; societies</h3>
+                        <p>Heritage, photography, golf and special-interest groups.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= OTHER DESTINATIONS ================= -->
+        <section class="sec" style="background:#fff">
+            <div class="wrap">
+                <div class="top">
+                    <div>
+                        <div class="eyebrow">Beyond Dubai</div>
+                        <h2 class="rv">Other destinations.</h2>
+                    </div><a class="btn dk" href="/destinations/">All destinations</a>
+                </div>
+                <div class="bn">
+                    <a class="bt big rv" href="/packages/maldives-escape/">
+                        <figure class="ph"><img src="https://images.unsplash.com/photo-1551918120-9739cb430c6d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Maldives Escape" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="ar" aria-hidden="true">&rarr;</span>
+                        <div class="t"><small>Maldives</small>
+                            <h3>Maldives Escape</h3>
+                            <p>Lagoon and overwater villa time.</p>
+                        </div>
+                    </a>
+                    <a class="bt rv" href="/packages/bali-holiday/">
+                        <figure class="ph"><img src="https://images.unsplash.com/photo-1604999333679-b86d54738315?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Bali Holiday" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="ar" aria-hidden="true">&rarr;</span>
+                        <div class="t"><small>Indonesia</small>
+                            <h3>Bali Holiday</h3>
+                        </div>
+                    </a>
+                    <a class="bt rv" href="/packages/thailand-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=70"
+                                alt="Thailand Holiday" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="ar" aria-hidden="true">&rarr;</span>
+                        <div class="t"><small>Thailand</small>
+                            <h3>Thailand Holiday</h3>
+                        </div>
+                    </a>
+                    <a class="bt rv" href="/packages/vietnam-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1600&q=70"
+                                alt="Vietnam Holiday" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="ar" aria-hidden="true">&rarr;</span>
+                        <div class="t"><small>Vietnam</small>
+                            <h3>Vietnam Holiday</h3>
+                        </div>
+                    </a>
+                    <a class="bt rv" href="/packages/georgia-holiday/">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1600&q=70"
+                                alt="Georgia Holiday" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="ar" aria-hidden="true">&rarr;</span>
+                        <div class="t"><small>Georgia</small>
+                            <h3>Georgia Holiday</h3>
+                        </div>
+                    </a>
+                    <a class="bt wide rv" href="/packages/abu-dhabi-holiday/">
+                        <figure class="ph"><img src="https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Abu Dhabi Holiday" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                                onerror="this.remove()"></figure><span class="ar" aria-hidden="true">&rarr;</span>
+                        <div class="t"><small>United Arab Emirates</small>
+                            <h3>Abu Dhabi Holiday</h3>
+                            <p>Culture, architecture and beaches in the capital.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= WHY CITY ONE UK (light) ================= -->
+        <section class="why2 sec">
+            <div class="wrap">
+                <div class="sh lt">
+                    <div class="eyebrow">Why City One UK</div>
+                    <h2 class="rv">Planned around you.</h2>
+                    <p>No two travellers are the same, so no two holidays should be either.</p>
+                </div>
+                <div class="wg">
+                    <div class="wc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M15.5 8.5l-2 5-5 2 2-5z" />
+                            </svg></div>
+                        <h3>Tailor-made holidays</h3>
+                        <p>Itineraries shaped around your dates, budget and interests.</p>
+                    </div>
+                    <div class="wc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
+                                <circle cx="12" cy="9.5" r="2.5" />
+                            </svg></div>
+                        <h3>Destination knowledge</h3>
+                        <p>Guidance on where to stay and what to see.</p>
+                    </div>
+                    <div class="wc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M4 14v-2a8 8 0 0 1 16 0v2" />
+                                <rect x="3" y="14" width="4" height="6" rx="1.5" />
+                                <rect x="17" y="14" width="4" height="6" rx="1.5" />
+                            </svg></div>
+                        <h3>Personal assistance</h3>
+                        <p>A real person to talk through your enquiry.</p>
+                    </div>
+                    <div class="wc rv">
+                        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+                            </svg></div>
+                        <h3>Family, luxury &amp; group planning</h3>
+                        <p>From relaxed family breaks to high-end stays and group trips.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= IDEAS & GUIDES ================= -->
+        <section class="jr3 sec">
+            <div class="wrap">
+                <div class="top">
+                    <div>
+                        <div class="eyebrow">Travel journal</div>
+                        <h2 class="rv">Ideas &amp; guides.</h2>
+                    </div><a class="btn dk" href="/blog/">All articles</a>
+                </div>
+                <div class="jl">
+                    <a href="/blog/dubai-travel-guide/" class="jf rv">
+                        <figure class="ph"><img
+                                src="https://images.unsplash.com/photo-1674444589678-373b56a61a6f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Dubai travel guide for UK visitors" loading="lazy" decoding="async"
+                                referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                        <div class="b"><span class="cat">Guide</span>
+                            <h3>Dubai travel guide for UK visitors</h3>
+                            <p>Flights, weather, getting around and what to pack for your first trip.</p>
+                        </div>
+                    </a>
+                    <div class="jside">
+                        <a href="/blog/best-time-to-visit-dubai/" class="js rv">
+                            <figure class="ph"><img
+                                    src="https://images.unsplash.com/photo-1784285571900-fdd73d3c161a?auto=format&fit=crop&w=1600&q=70"
+                                    alt="When is the best time to visit Dubai?" loading="lazy" decoding="async"
+                                    referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                            <div class="b"><span class="cat">Planning</span>
+                                <h3>When is the best time to visit Dubai?</h3>
+                                <p>Weather, crowds and the best seasons to go.</p><span class="more">Read guide
+                                    &rarr;</span>
+                            </div>
+                        </a>
+                        <a href="/blog/dubai-and-abu-dhabi/" class="js rv">
+                            <figure class="ph"><img
+                                    src="https://images.unsplash.com/photo-1512971064777-efe44a486ae0?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                    alt="Combining Dubai and Abu Dhabi" loading="lazy" decoding="async"
+                                    referrerpolicy="no-referrer" onerror="this.remove()"></figure>
+                            <div class="b"><span class="cat">Itineraries</span>
+                                <h3>Combining Dubai and Abu Dhabi</h3>
+                                <p>How to pair both cities without rushing.</p><span class="more">Read guide
+                                    &rarr;</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FINAL CTA ================= -->
+        <section class="fin2">
+            <div class="wrap">
+                <div class="eyebrow">Enquiries</div>
+                <h2 class="rv">Let&rsquo;s plan your next journey.</h2>
+                <p>Tell us your dates, departure airport and the kind of holiday you have in mind, and we will prepare a
+                    tailored quote.</p>
+                <div class="cta"><a class="btn" href="/contact/" data-enquire="">Start your enquiry</a><a
+                        class="btn ghost" href="/packages/">Browse packages</a></div>
+                <address>[add business email] &nbsp;|&nbsp; [add UK phone] &nbsp;|&nbsp; [add confirmed UK address]
+                </address>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="ftr">
+        <div class="wrap">
+            <div><a class="logo" href="/" style="display:inline-block"><img src="/assets/img/logo.png" width="110"
+                        height="41" alt="City One Tourism &amp; Travel"></a>
+                <p style="margin-top:1rem">City One UK plans tailor-made holidays from the United Kingdom to Dubai and
+                    beyond.</p>
+                <p style="margin-top:1rem">[add business email]<br>[add UK phone]<br>[add confirmed UK address]</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/destinations/">Destinations</a></li>
+                    <li><a href="/destinations/dubai/">Dubai Holidays</a></li>
+                    <li><a href="/packages/">Packages</a></li>
+                    <li><a href="/experiences/">Experiences</a></li>
+                    <li><a href="/about/">About Us</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                    <li><a href="/blog/">Travel Journal</a></li>
+                    <li><a href="/faq/">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Destinations</h4>
+                <ul>
+                    <li><a href="/destinations/dubai/">Dubai</a></li>
+                    <li><a href="/destinations/abu-dhabi/">Abu Dhabi</a></li>
+                     
+                    <li><a href="/destinations/oman/">Oman</a></li>
+                    <li><a href="/destinations/qatar/">Qatar</a></li>
+                    <li><a href="/destinations/saudi-arabia/">Saudi Arabia</a></li>
+                    <li><a href="/destinations/bahrain/">Bahrain</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Packages</h4>
+                <ul>
+                    <li><a href="/packages/dubai-city-break/">Dubai City Break</a></li>
+                    <li><a href="/packages/dubai-abu-dhabi/">Dubai &amp; Abu Dhabi Holiday</a></li>
+                    <li><a href="/packages/dubai-adventure/">Dubai Adventure Holiday</a></li>
+                    <li><a href="/packages/dubai-luxury-escape/">Dubai Luxury Escape</a></li>
+                    <li><a href="/packages/dubai-family-holiday/">Dubai Family Holiday</a></li>
+                    <li><a href="/packages/dubai-honeymoon/">Dubai Honeymoon</a></li>
+                    <li><a href="/packages/dubai-heritage-culture/">Heritage &amp; Culture</a></li>
+                    <li><a href="/packages/group-holidays/">Group Packages</a></li>
+                </ul>
+                <h4 style="margin-top:1.5rem">Legal</h4>
+                <ul>
+                    <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                    <li><a href="/cookie-policy/">Cookie Policy</a></li>
+                    <li><a href="/terms-and-conditions/">Terms and Conditions</a></li>
+                    <li><a href="/accessibility/">Accessibility Statement</a></li>
+                    <li><a href="/complaints/">Complaints</a></li>
+                    <li><a href="#" data-ckopen>Cookie settings</a></li>
+                </ul>
+            </div>
+            <div class="sm">&copy; 2026 City One UK. [add company number, registered office, ATOL/ABTA only if
+                verified]. Social links: [add verified profiles].</div>
+        </div>
+    </footer>
+
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Enquiry form">
+        <div class="mbox"><button class="mx" aria-label="Close">&times;</button>
+            <h2 style="font-size:2rem">Plan your journey</h2>
+            <p style="margin:.5rem 0 1.5rem">Tell us about your holiday. This is an enquiry, not a booking.</p>
+            <form class="enq" novalidate><input class="hp" name="website" tabindex="-1" autocomplete="off"
+                    aria-hidden="true">
+                <div><label>Full name<input name="fullname" type="text" autocomplete="name" required></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>Email address<input name="email" type="email" autocomplete="email" required></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>UK contact number<input name="phone" type="tel" autocomplete="tel" required></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>Departure airport<select name="airport">
+                            <option>London (Heathrow)</option>
+                            <option>London (Gatwick)</option>
+                            <option>Manchester</option>
+                            <option>Birmingham</option>
+                            <option>Edinburgh</option>
+                            <option>Glasgow</option>
+                            <option>Other UK airport</option>
+                        </select></label></div>
+                <div><label>Destination<select name="destination">
+                            <option>Dubai</option>
+                            <option>Abu Dhabi</option>
+                            <option>Ras Al Khaimah</option>
+                            <option>Oman</option>
+                            <option>Qatar</option>
+                            <option>Saudi Arabia</option>
+                            <option>Bahrain</option>
+                            <option>Maldives</option>
+                            <option>Turkey</option>
+                            <option>Thailand</option>
+                            <option>Bali</option>
+                            <option>Vietnam</option>
+                            <option>Egypt</option>
+                            <option>Georgia</option>
+                            <option>Armenia</option>
+                            <option>Kenya</option>
+                            <option>Azerbaijan</option>
+                        </select></label></div>
+                <div><label>Preferred package<select name="package">
+                            <option value="">Not sure yet</option>
+                            <option>Dubai City Break</option>
+                            <option>Dubai &amp; Abu Dhabi Holiday</option>
+                            <option>Dubai Adventure Holiday</option>
+                            <option>Dubai Luxury Escape</option>
+                            <option>Dubai Family Holiday</option>
+                            <option>Dubai Honeymoon</option>
+                            <option>Dubai Desert Safari</option>
+                            <option>Dubai Shopping Holiday</option>
+                            <option>Dubai Beach Holiday</option>
+                            <option>Dubai Heritage &amp; Culture</option>
+                            <option>Abu Dhabi Art &amp; Culture</option>
+                            <option>Group Holiday</option>
+                            <option>Abu Dhabi Holiday</option>
+                            <option>Bali Holiday</option>
+                            <option>Maldives Escape</option>
+                            <option>Thailand Holiday</option>
+                            <option>Vietnam Holiday</option>
+                            <option>Georgia Holiday</option>
+                            <option>Turkey Holiday</option>
+                            <option>Egypt Holiday</option>
+                            <option>Oman Holiday</option>
+                            <option>Qatar Holiday</option>
+                        </select></label></div>
+                <div><label>Departure date<input name="depart" type="date"></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>Return date<input name="return" type="date"></label>
+                    <div class="err"></div>
+                </div>
+                <div><label><input type="checkbox" name="flexible" style="width:auto"> Flexible dates</label></div>
+                <div><label>Holiday duration<select name="duration">
+                            <option>Weekend</option>
+                            <option>3-5 nights</option>
+                            <option>6-8 nights</option>
+                            <option>9+ nights</option>
+                        </select></label></div>
+                <div><label>Number of adults<input name="adults" type="number" min="1" value="2"></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>Number of children<input name="children" type="number" min="0" value="0"></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>Group size (groups only)<input name="groupsize" type="number" min="10"
+                            placeholder="e.g. 25"></label>
+                    <div class="err"></div>
+                </div>
+                <div><label>Type of group<select name="grouptype">
+                            <option value="">Not a group booking</option>
+                            <option>Friends &amp; family</option>
+                            <option>Corporate / incentive</option>
+                            <option>School / university</option>
+                            <option>Club / society</option>
+                            <option>Other group</option>
+                        </select></label></div>
+                <div class="f"><label style="font-weight:400"><input type="checkbox" name="leaderplace"
+                            style="width:auto"> Group leader place requested (groups only)</label></div>
+                <div class="f"><label>Additional requirements<textarea name="notes" rows="3"></textarea></label></div>
+                <div class="f"><label style="font-weight:400"><input type="checkbox" name="privacy" style="width:auto">
+                        I have read the <a href="/privacy-policy/">Privacy Policy</a> and agree City One UK may contact
+                        me about this enquiry.</label>
+                    <div class="err"></div>
+                </div>
+                <div class="f"><label style="font-weight:400"><input type="checkbox" name="marketing"
+                            style="width:auto"> Optional: send me holiday inspiration and offers by email.</label></div>
+                <div class="f"><button class="btn" type="submit">Send enquiry</button></div>
+                <div class="msg" role="status"></div>
+            </form>
+        </div>
+    </div>
+    <div class="ck" role="dialog" aria-label="Cookie consent"><b>Cookies</b>
+        <p>We use essential cookies only unless you agree to analytics. <a href="/cookie-policy/"
+                style="color:#fff">Cookie Policy</a></p>
+        <div class="row"><button class="btn" data-ck="all">Accept all</button><button class="btn ghost"
+                data-ck="essential">Reject non-essential</button></div>
+    </div>
+    <script src="/assets/js/config.js"></script>
+    <script src="/assets/js/main.js"></script>
+
+    <!-- number counter animation -->
+    <script>
+        (function () {
+            var els = document.querySelectorAll('[data-count]');
+            if (!els.length) return;
+            var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+            function fmt(n) { return n.toLocaleString('en-GB'); }
+            function run(el) {
+                var end = parseInt(el.getAttribute('data-count'), 10), dur = 2200, start = null;
+                if (reduce) { el.textContent = fmt(end); return; }
+                function step(t) {
+                    if (!start) start = t;
+                    var p = Math.min((t - start) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+                    el.textContent = fmt(Math.floor(end * e));
+                    if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(end);
+                }
+                requestAnimationFrame(step);
+            }
+            if (!('IntersectionObserver' in window)) return;
+            els.forEach(function (el) { el.textContent = '0'; });
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (x) { if (x.isIntersecting) { run(x.target); io.unobserve(x.target); } });
+            }, { threshold: .6 });
+            els.forEach(function (el) { io.observe(el); });
+        })();
+    </script>
+
+    <!-- scenes: expanding panels -->
+    <script>
+        (function () {
+            var items = document.querySelectorAll('.ac');
+            if (!items.length) return;
+            function set(el) { items.forEach(function (i) { i.classList.toggle('on', i === el); }); }
+            var hover = window.matchMedia && matchMedia('(hover:hover)').matches;
+            items.forEach(function (el) {
+                el.addEventListener('click', function () { set(el); });
+                el.addEventListener('focus', function () { set(el); });
+                el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); set(el); } });
+                if (hover) el.addEventListener('mouseenter', function () { set(el); });
+            });
+        })();
+    </script>
+</body>
+
+</html>
