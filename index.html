@@ -1015,6 +1015,40 @@
             color: #fff;
             font-size: .9rem
         }
+
+        /* New Year offer popup */
+        .ny-pop { font-family: var(--sans); position: fixed; inset: 0; z-index: 10000; display: flex; align-items: center; justify-content: center; padding: 1rem; background: rgba(0, 0, 0, .6); opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility .35s; }
+        .ny-pop.show { opacity: 1; visibility: visible; }
+        .ny-box { position: relative; width: min(640px, 100%); background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, .35); transform: translateY(20px) scale(.97); transition: transform .4s ease; }
+        .ny-pop.show .ny-box { transform: none; }
+        .ny-img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 8; object-fit: cover; }
+        .ny-body { padding: 1.5rem 1.75rem 1.75rem; text-align: center; }
+        .ny-badge { display: inline-block; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: #fff; background: #c9a227; padding: .3rem .8rem; border-radius: 999px; }
+        .ny-body h2 { margin: .9rem 0 .4rem; font-family: var(--serif); font-weight: 700; font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.15; color: #111; text-transform: none; letter-spacing: 0; }
+        .ny-body > * { opacity: 0; transform: translateY(14px); }
+        .ny-pop.show .ny-body > * { animation: nyUp .6s cubic-bezier(.2, .7, .2, 1) forwards; }
+        .ny-pop.show .ny-body > :nth-child(1) { animation-delay: .15s; }
+        .ny-pop.show .ny-body > :nth-child(2) { animation-delay: .25s; }
+        .ny-pop.show .ny-body > :nth-child(3) { animation-delay: .35s; }
+        .ny-pop.show .ny-body > :nth-child(4) { animation-delay: .45s; }
+        .ny-pop.show .ny-body > :nth-child(5) { animation-delay: .55s; }
+        .ny-pop.show .ny-img { animation: nyZoom 1.6s ease-out both; }
+        .ny-badge { animation: nyPulse 2.4s ease-in-out 1s infinite; }
+        .ny-cta { transition: background .25s, color .25s, transform .25s; }
+        .ny-cta:hover, .ny-cta:focus-visible { transform: translateY(-2px); }
+        .ny-close { transition: background .25s, transform .3s; }
+        .ny-close:hover { transform: rotate(90deg); }
+        @keyframes nyUp { to { opacity: 1; transform: none; } }
+        @keyframes nyZoom { from { transform: scale(1.12); } to { transform: scale(1); } }
+        @keyframes nyPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(201, 162, 39, .55); } 50% { box-shadow: 0 0 0 10px rgba(201, 162, 39, 0); } }
+        @media (prefers-reduced-motion: reduce) { .ny-pop *, .ny-pop { animation: none !important; transition: none !important; } .ny-body > * { opacity: 1; transform: none; } }
+        .ny-body .ny-off { font-size: clamp(2.2rem, 6vw, 3rem); font-weight: 800; color: #c9a227; line-height: 1; margin: .2rem 0 .6rem; }
+        .ny-body p { margin: 0 0 1.25rem; color: #444; }
+        .ny-cta { display: inline-block; background: #111; color: #fff; text-decoration: none; padding: .85rem 1.8rem; border-radius: 999px; font-weight: 600; }
+        .ny-cta:hover, .ny-cta:focus-visible { background: #c9a227; color: #111; }
+        .ny-close { position: absolute; top: .6rem; right: .6rem; width: 38px; height: 38px; border-radius: 50%; border: 0; background: rgba(0, 0, 0, .55); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; }
+        .ny-close:hover, .ny-close:focus-visible { background: #000; }
+        @media (max-width: 520px) { .ny-body { padding: 1.25rem; } }
     </style>
 
     <script
@@ -1077,14 +1111,14 @@
         <!-- ================= HERO ================= -->
         <section class="hero2">
             <div class="slides">
-                <div class="slide on"><img src="/assets/img/hero/desert.png"
+                <div class="slide on"><img src="images/hero1 (2).png"
                         alt="Two City One safari vehicles driving across Dubai desert dunes at sunset"
                         fetchpriority="high" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
                 </div>
-                <div class="slide"><img src="/assets/img/hero/Dubai skyline under a bright blue sky.png"
+                <div class="slide"><img src="images/hero2.png"
                         alt="Burj Khalifa and the Dubai skyline" loading="lazy" decoding="async"
                         referrerpolicy="no-referrer" onerror="this.remove()"></div>
-                <div class="slide"><img src="/assets/img/hero/Dubai honeymoon at golden sunset.png"
+                <div class="slide"><img src="images/hero3.png"
                         alt="Burj Al Arab, Dubai" loading="lazy" decoding="async" referrerpolicy="no-referrer"
                         onerror="this.remove()"></div>
                 <div class="slide"><img src="/assets/img/hero/Dubai Marina Night Dhow Cruise.png"
@@ -1851,6 +1885,48 @@
         <div class="row"><button class="btn" data-ck="all">Accept all</button><button class="btn ghost"
                 data-ck="essential">Reject non-essential</button></div>
     </div>
+    <!-- New Year offer popup: appears 8 seconds after the page opens, once per visit -->
+    <div class="ny-pop" id="nyPop" role="dialog" aria-modal="true" aria-labelledby="nyTitle" aria-hidden="true">
+        <div class="ny-box">
+            <button class="ny-close" type="button" id="nyClose" aria-label="Close offer">&times;</button>
+            <img class="ny-img" src="/images/hero2.png" alt="Happy New Year 2027 holiday offer" loading="lazy" decoding="async">
+            <div class="ny-body">
+                <span class="ny-badge">Happy New Year 2027</span>
+                <h2 id="nyTitle">Book any tour now</h2>
+                <div class="ny-off">10% OFF</div>
+                <p>Start 2027 with a trip to remember. Enquire today and save 10% on any booking.</p>
+                <a class="ny-cta" href="/contact/">Enquire now</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var pop = document.getElementById('nyPop');
+            if (!pop) return;
+            var closeBtn = document.getElementById('nyClose');
+            var lastFocus = null;
+            function open() {
+                lastFocus = document.activeElement;
+                pop.classList.add('show');
+                pop.setAttribute('aria-hidden', 'false');
+                closeBtn.focus();
+            }
+            function close() {
+                pop.classList.remove('show');
+                pop.setAttribute('aria-hidden', 'true');
+                try { sessionStorage.setItem('nyPopSeen', '1'); } catch (e) {}
+                if (lastFocus && lastFocus.focus) lastFocus.focus();
+            }
+            var seen = false;
+            try { seen = sessionStorage.getItem('nyPopSeen') === '1'; } catch (e) {}
+            if (!seen) setTimeout(open, 8000);
+            closeBtn.addEventListener('click', close);
+            pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && pop.classList.contains('show')) close();
+            });
+        })();
+    </script>
     <script src="/assets/js/config.js"></script>
     <script src="/assets/js/main.js"></script>
 
