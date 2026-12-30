@@ -67,7 +67,7 @@ def hdr(cur):
         if t=="Destinations":dd="<ul class=dd>"+"".join(f'<li><a href="/destinations/{d[0]}/">{d[1]}</a></li>' for d in DEST[:8])+"</ul>"
         if t=="Packages":dd="<ul class=dd>"+"".join(f'<li><a href="/packages/{p[0]}/">{p[1]}</a></li>' for p in PK[:8])+"</ul>"
         return f'<li><a href="{u}"{" class=on" if u==cur else ""}>{t}</a>{dd}</li>'
-    return f'<header class="hdr"><div class="wrap"><a class="logo" href="/"><img src="/assets/img/logo.png" width="130" height="49" alt="City One Tourism &amp; Travel"></a><ul class="nav">{"".join(li(*n) for n in NAV)}</ul><a href="/contact/" class="btn" data-enquire="">Enquire Now</a><button class="burger" aria-label="Open menu">MENU</button></div></header><nav class="mnav" aria-label="Mobile"><button>CLOSE &times;</button>{"".join(f"<a href={u}>{t}</a>" for t,u in NAV)}<a href="/contact/" data-enquire="">Enquire Now</a></nav>'
+    return f'<header class="hdr"><div class="wrap"><a class="logo" href="/"><img src="/assets/img/logo.png" width="130" height="57" alt="City One Tourism &amp; Travel"></a><ul class="nav">{"".join(li(*n) for n in NAV)}</ul><a href="/contact/" class="btn" data-enquire="">Enquire Now</a><button class="burger" aria-label="Open menu">MENU</button></div></header><nav class="mnav" aria-label="Mobile"><button>CLOSE &times;</button>{"".join(f"<a href={u}>{t}</a>" for t,u in NAV)}<a href="/contact/" data-enquire="">Enquire Now</a></nav>'
 def form():
     f=lambda n,l,t="text",ex="":f'<div><label>{l}<input name="{n}" type="{t}" {ex}></label><div class="err"></div></div>'
     ap="".join(f"<option>{a}</option>" for a in ["London (Heathrow)","London (Gatwick)","Manchester","Birmingham","Edinburgh","Glasgow","Other UK airport"])
@@ -80,7 +80,7 @@ def form():
 <div class="f"><label style="font-weight:400"><input type="checkbox" name="marketing" style="width:auto"> Optional: send me holiday inspiration and offers by email.</label></div>
 <div class="f"><button class="btn" type="submit">Send enquiry</button></div><div class="msg" role="status"></div></form>'''
 def ftr():
-    return f'''<footer class="ftr"><div class="wrap"><div><a class="logo" href="/" style="display:inline-block"><img src="/assets/img/logo.png" width="110" height="41" alt="City One Tourism &amp; Travel"></a><p style="margin-top:1rem">City One UK plans tailor-made holidays from the United Kingdom to Dubai and beyond.</p><p style="margin-top:1rem">{INFO["email"]}<br>{INFO["phone"]}<br>{INFO["address"]}</p></div>
+    return f'''<footer class="ftr"><div class="wrap"><div><a class="logo" href="/" style="display:inline-block"><img src="/assets/img/logo.png" width="110" height="48" alt="City One Tourism &amp; Travel"></a><p style="margin-top:1rem">City One UK plans tailor-made holidays from the United Kingdom to Dubai and beyond.</p><p style="margin-top:1rem">{INFO["email"]}<br>{INFO["phone"]}<br>{INFO["address"]}</p></div>
 <div><h4>Explore</h4><ul>{"".join(f'<li><a href="{u}">{t}</a></li>' for t,u in NAV)}<li><a href="/blog/">Travel Journal</a></li><li><a href="/faq/">FAQ</a></li></ul></div>
 <div><h4>Destinations</h4><ul>{"".join(f'<li><a href="/destinations/{d[0]}/">{d[1]}</a></li>' for d in DEST[:7])}</ul></div>
 <div><h4>Packages</h4><ul>{"".join(f'<li><a href="/packages/{p[0]}/">{p[1]}</a></li>' for p in PK[:6])}</ul><h4 style="margin-top:1.5rem">Legal</h4><ul>{"".join(f'<li><a href="/{k}/">{v[0]}</a></li>' for k,v in LEGAL.items())}<li><a href="#" data-ckopen>Cookie settings</a></li></ul></div>
